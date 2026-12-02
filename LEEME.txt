@@ -1,0 +1,8 @@
+NOTICIAS AL DÍA - PROYECTO DE PÁGINA WEB
+
+1. Abra index.html para ver la página principal.
+2. Los archivos nacionales.html, internacionales.html, deportes.html y entretenimiento.html son secciones separadas.
+3. Mantenga todos los archivos en la misma carpeta.
+4. Personalice correo, teléfono y redes sociales en cada archivo HTML.
+5. Antes de entregar, revise las noticias y actualice las fechas/enlaces. El contenido es una maqueta académica con resúmenes y enlaces a medios externos.
+6. Para publicar, puede subir toda la carpeta a un servicio de alojamiento estático como GitHub Pages o Netlify.
